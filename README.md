@@ -16,4 +16,12 @@ pip install -r requirements.txt
 
 ```cmd
 uv sync
+
+## Documentation
+
+Documentation is generated with `pdoc` and published to GitHub Pages. When deployed, it will be available at:
+
+	https://<your-github-login>.github.io/<your-repo-name>/
+
+Replace `<your-github-login>` and `<your-repo-name>` with your repository details.
 ```
