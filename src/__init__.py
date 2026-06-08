@@ -46,4 +46,6 @@ Authors
 ------
 Łukasz Kułacz - initial implementation, testing, documentation
 
+Tobiasz Drożyński - documentation and improvements
+
 """
